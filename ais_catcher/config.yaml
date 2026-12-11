@@ -16,12 +16,3 @@ ports:
   8100/tcp: 8100
 map:
   - addon_config:rw
-options:
-  default_lease: 86400
-  dns:
-    - 8.8.8.8
-    - 8.8.4.4
-  ntp: []
-  domain: null
-  hosts: []
-  max_lease: 1728
