@@ -1,7 +1,7 @@
 # -------------------
 # The build container
 # -------------------
-FROM debian:bullseye-slim AS build
+FROM debian:trixie-slim AS build
 
 RUN apt-get update
 RUN apt-get upgrade -y
@@ -15,11 +15,8 @@ RUN cd /root/AIS-catcher; mkdir build; cd build; cmake ..; make; make install
 # -------------------------
 # The application container
 # -------------------------
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.3.0
-#FROM ${BUILD_FROM}
-
-FROM ghcr.io/hassio-addons/debian-base:9.3.0
-# hadolint ignore=DL3006
+ARG BUILD_FROM=gghcr.io/home-assistant/base-debian:trixie
+FROM ghcr.io/home-assistant/base-debian:trixie
 
 
 RUN apt-get update

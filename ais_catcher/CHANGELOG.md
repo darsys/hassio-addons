@@ -1,5 +1,9 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+
+## 0.1.23
+- fixed docker urls
+
 ## 0.1.22
 - removed options for now
 

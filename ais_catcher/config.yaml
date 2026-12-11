@@ -1,6 +1,6 @@
 name: "AIS Catcher"
 description: "AIS-catcher: A multi-platform AIS Receiver"
-version: "0.1.22"
+version: "0.1.23"
 slug: "ais_catcher"
 init: false
 usb: true
