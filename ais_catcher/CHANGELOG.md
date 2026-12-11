@@ -1,5 +1,8 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## 0.1.21
+- update HA debian image path and images
+
 ## 0.1.20
 
 - Update HA debian base images to 9.3.0
