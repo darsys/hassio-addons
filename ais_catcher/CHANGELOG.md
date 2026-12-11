@@ -1,5 +1,8 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## 0.1.22
+- removed options for now
+
 ## 0.1.21
 - update HA debian image path and images
 
